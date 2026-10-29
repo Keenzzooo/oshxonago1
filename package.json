@@ -1,0 +1,14 @@
+{
+  "name": "oshxonago",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 execute oshxonago-db --local --file=migrations/0001_init.sql",
+    "db:remote": "wrangler d1 execute oshxonago-db --remote --file=migrations/0001_init.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
